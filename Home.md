@@ -2,11 +2,22 @@
 
 ## Components documentation
 
+### DVB-S2 Tx
+
+| ![dvbs2_tx block diagram](images/dvbs2_tx.png) |
+| :---:                                          |
+| **DVB-S2 Tx block diagram**                    |
+
+This is the top module for the DVB-S2 transmitter, which instantiates the
+subcomponents needed by the standard. Note that the config is fully dynamic so at
+any given moment there might frames with potentially different configs moving
+inside the DVB-S2 Tx.
+
 ### AXI LDPC Encoder
 
-| ![axi_ldpc_encoder_block_diagram](images/axi_ldpc_encoder_block_diagram.png) |
-| :---:                                                                        |
-| **AXI LDPC Encoder block diagram**                                           |
+| ![axi_ldpc_encoder_core_block_diagram](images/axi_ldpc_encoder_core_block_diagram.png) |
+| :---:                                                                                  |
+| **AXI LDPC Encoder block diagram**                                                     |
 
 Data frame is fed to the frame data (`s_tdata)` and DVB parameters should be
 synchronized with it.
