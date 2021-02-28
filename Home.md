@@ -9,9 +9,9 @@
 | **DVB-S2 Tx block diagram**                    |
 
 This is the top module for the DVB-S2 transmitter, which instantiates the
-subcomponents needed by the standard. Note that the config is fully dynamic so at
-any given moment there might frames with potentially different configs moving
-inside the DVB-S2 Tx.
+subcomponents needed by the standard. Note that a frame's configuration
+parameters accompanies the data using AXI's TID/TUSER, meaning each input frame
+can have different parameters.
 
 ### AXI LDPC Encoder
 

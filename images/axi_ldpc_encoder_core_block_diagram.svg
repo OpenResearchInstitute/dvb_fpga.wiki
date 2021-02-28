@@ -15,8 +15,8 @@
    version="1.1"
    id="svg8"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="axi_ldpc_encoder_block_diagram.svg"
-   inkscape:export-filename="/home/souto/phase4ground/dvb_fpga.wiki/images/axi_ldpc_encoder_block_diagram.png"
+   sodipodi:docname="axi_ldpc_encoder_core_block_diagram.svg"
+   inkscape:export-filename="/home/souto/phase4ground/dvb_fpga.wiki/images/axi_ldpc_encoder_core_block_diagram.png"
    inkscape:export-xdpi="100"
    inkscape:export-ydpi="100">
   <defs
@@ -852,11 +852,11 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.89423773"
-     inkscape:cx="685.50004"
+     inkscape:zoom="0.71690617"
+     inkscape:cx="651.96479"
      inkscape:cy="265.50002"
      inkscape:document-units="mm"
-     inkscape:current-layer="g1736"
+     inkscape:current-layer="layer2"
      showgrid="false"
      inkscape:window-width="1920"
      inkscape:window-height="1167"
@@ -933,7 +933,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -942,15 +942,7 @@
      id="layer2"
      inkscape:label="Layer 2"
      style="display:inline"
-     transform="translate(5.4239587,4.4448022)">
-    <rect
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26458338;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       id="rect836-3"
-       width="362.47919"
-       height="140.22917"
-       x="-5.291667"
-       y="-4.3125105" />
-  </g>
+     transform="translate(5.4239587,4.4448022)" />
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
@@ -980,14 +972,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93888903px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="171.00191"
+       x="165.2812"
        y="87.66716"
        id="text840"><tspan
          sodipodi:role="line"
          id="tspan838"
-         x="171.00191"
+         x="165.2812"
          y="87.66716"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93888903px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">AXI LDPC Encoder</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.93888903px;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332">AXI LDPC Encoder core</tspan></text>
     <g
        id="g854"
        transform="translate(21.166679,48.947915)">
