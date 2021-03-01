@@ -13,7 +13,7 @@ subcomponents needed by the standard. Note that a frame's configuration
 parameters accompanies the data using AXI's TID/TUSER, meaning each input frame
 can have different parameters.
 
-### AXI LDPC Encoder
+### AXI LDPC Encoder Core
 
 | ![axi_ldpc_encoder_core_block_diagram](images/axi_ldpc_encoder_core_block_diagram.png) |
 | :---:                                                                                  |
@@ -30,3 +30,16 @@ frame bit (`s_ldpc_next`).
 When `s_ldpc_tlast` is received, accumulation is considered completed and the
 final accumulation begins, in which point the component will not accept any data
 until the output frame is fully written.
+
+### AXI Physical Layer Framer
+
+| ![axi_physical_layer_framer](images/axi_physical_layer_framer.png) |
+| :---:                                                              |
+| **AXI Physical Layer Framer block diagram**                        |
+
+Frame parameters are fed to the AXI PLFRAME Header block while data goes through
+the physical layer scrambler. The first arbiter is set up in interleaved mode
+to alternate between a header frame and a data frame. The resulting data stream
+is connected to a second arbiter whose other input is connected to the dummy
+frame generator. This arbiter is set up in absolute mode so that actual data
+frames take precedence over dummy frames.
